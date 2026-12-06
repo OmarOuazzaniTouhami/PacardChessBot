@@ -28,3 +28,6 @@ Disadvantages
 - probably everyone's gonna use minimax
 - Needs useful training data and feature design
 - Scoring many leaf positions may cost time
+
+For the bitboard : everything except castling, checking threatening positions, and king checks
+
