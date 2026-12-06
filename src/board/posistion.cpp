@@ -43,4 +43,5 @@ for (int k=0;k<=7;k+=1){
     pos.pieces[1][3] = addSquare(pos.pieces[1][3], makeSquare(7,7));
 
     pos.sideToMove = 0; 
+    pos.enPassantPosi = -1;
 }
